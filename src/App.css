@@ -1,0 +1,25 @@
+
+.clrBtn {
+  width: 330px;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  color: "#333";
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.clrBtn:hover {
+  background: transparent;
+  transform: scale(1.03);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.4);
+}
+.clrBtn:active{
+  background:#4fc3f7;
+  transform:scale(0.97)
+}
